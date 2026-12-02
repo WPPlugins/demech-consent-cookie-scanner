@@ -1,0 +1,6 @@
+/* Styling for the isolated cookie-banner live preview document. */
+html,body{margin:0;width:100%;min-height:100%;background:#f4f6fa}
+body{font-family:system-ui,sans-serif}
+.pg-demo-page{padding:35px;color:#b9c2d1}
+.pg-demo-line{height:16px;border-radius:7px;background:#e0e6ef;margin:0 0 14px;max-width:55%}
+.pg-demo-line.short{max-width:30%}
